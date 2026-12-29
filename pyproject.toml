@@ -40,6 +40,8 @@ dev = [
     "mypy",
     "numpy",
     "matplotlib",
+    # Pillow 13 requires Python >=3.11; keep 3.10 resolvable on 12.x.
+    "pillow>=13.0.0; python_full_version >= '3.11'",
 ]
 
 [tool.setuptools]
